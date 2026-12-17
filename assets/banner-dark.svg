@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" fill="none" role="img" aria-label="Xiaobo Zhang — Robotics Planning, Manipulation and Edge Vision">
+  <title>Xiaobo Zhang (@kellyrest) — M.S. in AI @ Northeastern University</title>
+  <defs>
+    <!-- Soft Slate-Blue Dark Palette (airy, never heavy pure black) -->
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#162033"/>
+      <stop offset="55%" stop-color="#1b2942"/>
+      <stop offset="100%" stop-color="#20324f"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(976 135) rotate(90) scale(175 225)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#1b2942" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="48" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ellipse-stroke" x1="890" y1="62" x2="1062" y2="208" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <linearGradient id="traj-stroke" x1="856" y1="199" x2="1094" y2="79" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#a5b4fc" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="dot-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#64748b" fill-opacity="0.42"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="1199" height="269" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseSoft {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes orbitSlow {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      .pulse-dot { animation: pulseSoft 3.2s ease-in-out infinite; }
+      .orbit-ring { transform-origin: 976px 135px; animation: orbitSlow 48s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect width="1200" height="270" fill="url(#bg-dark)"/>
+    <rect x="640" y="0" width="560" height="270" fill="url(#dot-grid-dark)"/>
+    <rect x="640" y="0" width="560" height="270" fill="url(#glow-cyan)"/>
+    <rect x="48" y="0" width="352" height="2.5" fill="url(#accent-line)"/>
+
+    <!-- Affiliation pill -->
+    <rect x="48" y="34" width="298" height="26" rx="13" fill="#21324d" stroke="#3b5377" stroke-width="1"/>
+    <circle cx="65" cy="47" r="3.5" fill="#38bdf8" class="pulse-dot"/>
+    <text x="78" y="51" fill="#bae6fd" font-size="10.8" font-weight="600" letter-spacing="1.1" class="mono">M.S. IN AI · NORTHEASTERN UNIVERSITY</text>
+
+    <!-- Main Name + Handle -->
+    <text x="48" y="108" fill="#f8fafc" font-size="40" font-weight="700" letter-spacing="-0.6" class="sans">Xiaobo Zhang</text>
+    <text x="326" y="106" fill="#94a3b8" font-size="18" font-weight="500" class="mono">@kellyrest</text>
+
+    <!-- Positioning Subtitle + Education -->
+    <text x="48" y="146" fill="#e2e8f0" font-size="15.5" font-weight="500" class="sans">Robotics Planning &amp; Control · Embodied Manipulation · Edge Computer Vision</text>
+    <text x="48" y="172" fill="#94a3b8" font-size="13.5" font-weight="400" class="sans">M.S. Student in AI @ Northeastern University  ·  B.Eng. in Robotics @ CQUPT</text>
+
+    <!-- Focus Chips -->
+    <g transform="translate(48, 204)">
+      <rect x="0" y="0" width="184" height="28" rx="7" fill="#21324d" stroke="#364c6e" stroke-width="1"/>
+      <circle cx="14" cy="14" r="3" fill="#38bdf8"/>
+      <text x="26" y="18" fill="#e2e8f0" font-size="12" font-weight="500" class="sans">Planning &amp; Simulation</text>
+
+      <rect x="196" y="0" width="168" height="28" rx="7" fill="#21324d" stroke="#364c6e" stroke-width="1"/>
+      <circle cx="210" cy="14" r="3" fill="#a5b4fc"/>
+      <text x="222" y="18" fill="#e2e8f0" font-size="12" font-weight="500" class="sans">VLM 6D Grasping</text>
+
+      <rect x="376" y="0" width="178" height="28" rx="7" fill="#21324d" stroke="#364c6e" stroke-width="1"/>
+      <circle cx="390" cy="14" r="3" fill="#34d399"/>
+      <text x="402" y="18" fill="#e2e8f0" font-size="12" font-weight="500" class="sans">Jetson TensorRT AI</text>
+    </g>
+
+    <!-- Right Visual Motif -->
+    <g>
+      <circle cx="976" cy="135" r="94" stroke="#3b5377" stroke-width="1.1"/>
+      <circle cx="976" cy="135" r="76" stroke="#334a6b" stroke-width="1" stroke-dasharray="3 5" class="orbit-ring"/>
+      <circle cx="976" cy="135" r="46" stroke="#2d4160" stroke-width="1"/>
+
+      <line x1="874" y1="135" x2="1078" y2="135" stroke="#3b5377" stroke-width="1" stroke-dasharray="2 4"/>
+      <line x1="976" y1="33" x2="976" y2="237" stroke="#3b5377" stroke-width="1" stroke-dasharray="2 4"/>
+      <line x1="904" y1="63" x2="1048" y2="207" stroke="#2d4160" stroke-width="1"/>
+      <line x1="904" y1="207" x2="1048" y2="63" stroke="#2d4160" stroke-width="1"/>
+
+      <text x="1083" y="139" fill="#94a3b8" font-size="10.5" class="mono">0°</text>
+      <text x="1036" y="57" fill="#94a3b8" font-size="10.5" class="mono">45°</text>
+      <text x="968" y="26" fill="#94a3b8" font-size="10.5" class="mono">90°</text>
+      <text x="879" y="60" fill="#94a3b8" font-size="10.5" class="mono">135°</text>
+
+      <ellipse cx="976" cy="135" rx="64" ry="30" transform="rotate(-32 976 135)" stroke="url(#ellipse-stroke)" stroke-width="2" fill="#38bdf8" fill-opacity="0.09"/>
+      <ellipse cx="976" cy="135" rx="40" ry="18" transform="rotate(-32 976 135)" stroke="#a5b4fc" stroke-opacity="0.5" stroke-width="1"/>
+
+      <path d="M 856 199 C 900 181, 928 107, 976 135 C 1022 161, 1048 97, 1094 79" stroke="url(#traj-stroke)" stroke-width="2.2" stroke-linecap="round"/>
+
+      <circle cx="856" cy="199" r="4" fill="#34d399"/>
+      <circle cx="976" cy="135" r="4.5" fill="#38bdf8"/>
+      <circle cx="976" cy="135" r="9.5" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.2"/>
+      <circle cx="1094" cy="79" r="4" fill="#a5b4fc"/>
+
+      <rect x="818" y="211" width="76" height="22" rx="5" fill="#21324d" stroke="#3b5377" stroke-width="1"/>
+      <text x="856" y="225" text-anchor="middle" fill="#bae6fd" font-size="10" font-weight="600" class="mono">S0 · AoP</text>
+
+      <rect x="1086" y="42" width="84" height="22" rx="5" fill="#21324d" stroke="#3b5377" stroke-width="1"/>
+      <text x="1128" y="56" text-anchor="middle" fill="#c7d2fe" font-size="10" font-weight="600" class="mono">6-DoF RRT</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="269" rx="14" stroke="#3b5377" stroke-width="1"/>
+</svg>
